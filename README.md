@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/banner-night.svg">
+  <img src=".github/banner-day.svg" width="100%" alt="Ganeshotsav. Runs a neighbourhood festival, end to end.">
+</picture>
+
 # Shakuntal Nagar Ganeshotsav
 
 **A website and admin panel for running a neighbourhood Ganesh festival.** Families book their aarti online, and the organisers manage bookings, prasad sponsors, games and certificates in one place.
